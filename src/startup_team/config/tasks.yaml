@@ -1,0 +1,32 @@
+research_task:
+  description: >
+    Search the internet for the top 3 trends in "AI tools for university students" in 2024-2025.
+    Include specific examples of tools found.
+  expected_output: >
+    A list of 3 major trends with brief explanations and links.
+  agent: researcher
+
+tech_task:
+  description: >
+    Based on the trends, propose a modern tech stack (Frontend, Backend, Database) for building this app.
+    Explain why you chose each technology.
+  expected_output: >
+    A technical architecture summary.
+  agent: tech_lead
+
+marketing_task:
+  description: >
+    Write a short promotional blog post (Title + 2 paragraphs) announcing the app launch.
+    Use an exciting, energetic tone suitable for students.
+  expected_output: >
+    A blog post text in Markdown format.
+  agent: marketing_specialist
+
+file_save_task:
+  description: >
+    Compile the research, tech stack, and blog post.
+    Format them nicely with Markdown headers.
+    Save everything into a file named 'project_plan.md'.
+  expected_output: >
+    Confirmation that the file 'project_plan.md' was successfully saved.
+  agent: qa_analyst
